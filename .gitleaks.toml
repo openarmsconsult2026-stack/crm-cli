@@ -1,0 +1,15 @@
+# gitleaks config for crm-cli
+#
+# This repo has no secrets. It's a stdlib-only Python CLI operating on a
+# local SQLite file. The allowlist below is intentionally minimal — entries
+# only exist to pre-empt common false positives, not to hide anything real.
+
+title = "gitleaks config for crm-cli"
+
+[allowlist]
+description = "Documentation and config files"
+paths = [
+    '''\.gitleaks\.toml$''',
+    '''SECURITY\.md$''',
+    '''\.env\.example$''',
+]
