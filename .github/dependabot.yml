@@ -1,13 +1,9 @@
 version: 2
+# Note: no pip ecosystem entry — crm-cli has zero runtime dependencies
+# (stdlib-only Python) and dev dependencies use intentionally loose
+# version floors (pytest>=7.0, ruff>=0.1, mypy>=1.0) for install-compat.
+# CI tests the real latest versions via pip install.
 updates:
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "weekly"
-    open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
